@@ -32,7 +32,6 @@ Experience in Tunisia, Germany (space and energy) and Canada (robotics).
 | [**wireless-power-transfer**](https://github.com/abidnou/wireless-power-transfer) | Resonant inductive power transfer: LTspice simulation, bench prototype, design calculator | Power · LTspice |
 | [**tesla-coil-power-electronics**](https://github.com/abidnou/tesla-coil-power-electronics) | High-voltage oscillating SMPS driving a Tesla coil, with PCB layout and a tuning calculator | Power · HV · PCB |
 | [**lunar-base-simulation**](https://github.com/abidnou/lunar-base-simulation) | IEEE TSYP challenge: lunar base in Unreal Engine 5 with an ESP32 + LoRa link to an orbiting station | ESP32 · LoRa · UE5 |
-| [**darto-pm-test-bench**](https://github.com/abidnou/darto-pm-test-bench) | Automated data acquisition and live plots for a sensor test machine, with Excel export | LabVIEW · Arduino |
 
 ### 🛠️ Tech stack
 
